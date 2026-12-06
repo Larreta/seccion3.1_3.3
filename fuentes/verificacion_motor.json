@@ -1,0 +1,5305 @@
+[
+  {
+    "key": "3.1-1",
+    "case": 0,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "5 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 5,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "5",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-1",
+    "case": 1,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-1",
+    "case": 2,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-1",
+    "case": 3,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-1",
+    "case": 4,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-1",
+    "case": 5,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "0 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 0,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-2",
+    "case": 0,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-2",
+    "case": 1,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "1 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 1,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-2",
+    "case": 2,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "0 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 0,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-2",
+    "case": 3,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "3 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 3,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "3",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-2",
+    "case": 4,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "2 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 2,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-2",
+    "case": 5,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-3",
+    "case": 0,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-3",
+    "case": 1,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "2 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 2,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-3",
+    "case": 2,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "1 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 1,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-3",
+    "case": 3,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-3",
+    "case": 4,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-3",
+    "case": 5,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "4 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 4,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-4",
+    "case": 0,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "9 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 9,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "9",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 1,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "6 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 6,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "6",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 2,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "8 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 8,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "8",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 3,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 4,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "5 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 5,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "5",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 5,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "6 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 6,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "6",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 6,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "2 inversiones: par; signo 1.",
+      "A": null,
+      "inversions": 2,
+      "sign": 1,
+      "plot": [
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-4",
+    "case": 7,
+    "last": {
+      "title": "Paridad y signo",
+      "text": "7 inversiones: impar; signo -1.",
+      "A": null,
+      "inversions": 7,
+      "sign": -1,
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "check": "Se compararon todas las parejas i<j."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-5",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 7.",
+      "A": [
+        [
+          {
+            "n": "7",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "7",
+      "plot": [
+        {
+          "n": "7",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-5",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 30.",
+      "A": [
+        [
+          {
+            "n": "30",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "30",
+      "plot": [
+        {
+          "n": "30",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 26
+  },
+  {
+    "key": "3.1-5",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -24.",
+      "A": [
+        [
+          {
+            "n": "-24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-24",
+      "plot": [
+        {
+          "n": "-24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 26
+  },
+  {
+    "key": "3.1-5",
+    "case": 3,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 4.",
+      "A": [
+        [
+          {
+            "n": "4",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "4",
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 122
+  },
+  {
+    "key": "3.1-6",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 2.",
+      "A": [
+        [
+          {
+            "n": "2",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "2",
+      "plot": [
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-6",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 24.",
+      "A": [
+        [
+          {
+            "n": "24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "24",
+      "plot": [
+        {
+          "n": "24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 26
+  },
+  {
+    "key": "3.1-6",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -30.",
+      "A": [
+        [
+          {
+            "n": "-30",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-30",
+      "plot": [
+        {
+          "n": "-30",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 26
+  },
+  {
+    "key": "3.1-6",
+    "case": 3,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 2.",
+      "A": [
+        [
+          {
+            "n": "2",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "2",
+      "plot": [
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 122
+  },
+  {
+    "key": "3.1-7",
+    "case": 0,
+    "last": {
+      "title": "Término 24",
+      "text": "+a14·a23·a32·a41",
+      "A": null
+    },
+    "steps": 27
+  },
+  {
+    "key": "3.1-8",
+    "case": 0,
+    "last": {
+      "title": "Justificar que el determinante se conserva",
+      "text": "La multilinealidad separa la fila modificada en dos términos. El primero es el determinante original. El segundo contiene la fila añadida y otra fila proporcional a ella; ese determinante vale cero. Por eso sumar múltiplos de otras filas o columnas no altera el valor.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-9",
+    "case": 0,
+    "last": {
+      "title": "Por qué cambia el signo",
+      "text": "La alternancia del determinante significa que un intercambio de dos filas o de dos columnas multiplica por −1. Dos intercambios o dos cambios de signo aportan (−1)·(−1)=1. Las entradas pueden cambiar de lugar sin cambiar su valor.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-10",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 14.",
+      "A": [
+        [
+          {
+            "n": "14",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "14",
+      "plot": [
+        {
+          "n": "14",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-10",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 14.",
+      "A": [
+        [
+          {
+            "n": "14",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "14",
+      "plot": [
+        {
+          "n": "14",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-11",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "-4",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-11",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "6",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-12",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "-6",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-12",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-13",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "-4",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-13",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "6",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-14",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "-6",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-14",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.1-15",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 6
+  },
+  {
+    "key": "3.1-15",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -144.",
+      "A": [
+        [
+          {
+            "n": "-144",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-144",
+      "plot": [
+        {
+          "n": "-144",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 6
+  },
+  {
+    "key": "3.1-15",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 72.",
+      "A": [
+        [
+          {
+            "n": "72",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "72",
+      "plot": [
+        {
+          "n": "72",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-16",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -144.",
+      "A": [
+        [
+          {
+            "n": "-144",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-144",
+      "plot": [
+        {
+          "n": "-144",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.1-16",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -168.",
+      "A": [
+        [
+          {
+            "n": "-168",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-168",
+      "plot": [
+        {
+          "n": "-168",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-16",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 72.",
+      "A": [
+        [
+          {
+            "n": "72",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "72",
+      "plot": [
+        {
+          "n": "72",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-17",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 72.",
+      "A": [
+        [
+          {
+            "n": "72",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "72",
+      "plot": [
+        {
+          "n": "72",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-17",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 37
+  },
+  {
+    "key": "3.1-17",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -24.",
+      "A": [
+        [
+          {
+            "n": "-24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-24",
+      "plot": [
+        {
+          "n": "-24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-18",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -120.",
+      "A": [
+        [
+          {
+            "n": "-120",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-120",
+      "plot": [
+        {
+          "n": "-120",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.1-18",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 29.",
+      "A": [
+        [
+          {
+            "n": "29",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "29",
+      "plot": [
+        {
+          "n": "29",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-18",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 9.",
+      "A": [
+        [
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "9",
+      "plot": [
+        {
+          "n": "9",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-19",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -30.",
+      "A": [
+        [
+          {
+            "n": "-30",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-30",
+      "plot": [
+        {
+          "n": "-30",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.1-19",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 18
+  },
+  {
+    "key": "3.1-19",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 6.",
+      "A": [
+        [
+          {
+            "n": "6",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "6",
+      "plot": [
+        {
+          "n": "6",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-20",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -1.",
+      "A": [
+        [
+          {
+            "n": "-1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-1",
+      "plot": [
+        {
+          "n": "-1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-20",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -120.",
+      "A": [
+        [
+          {
+            "n": "-120",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-120",
+      "plot": [
+        {
+          "n": "-120",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.1-20",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -22.",
+      "A": [
+        [
+          {
+            "n": "-22",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-22",
+      "plot": [
+        {
+          "n": "-22",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-21",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -7.",
+      "A": [
+        [
+          {
+            "n": "-7",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-7",
+      "plot": [
+        {
+          "n": "-7",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 13
+  },
+  {
+    "key": "3.1-21",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 3.",
+      "A": [
+        [
+          {
+            "n": "3",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "3",
+      "plot": [
+        {
+          "n": "3",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-21",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -21.",
+      "A": [
+        [
+          {
+            "n": "-21",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-21",
+      "plot": [
+        {
+          "n": "-21",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-21",
+    "case": 3,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -24.",
+      "A": [
+        [
+          {
+            "n": "-24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-24",
+      "plot": [
+        {
+          "n": "-24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-21",
+    "case": 4,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -30.",
+      "A": [
+        [
+          {
+            "n": "-30",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-30",
+      "plot": [
+        {
+          "n": "-30",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-21",
+    "case": 5,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 720.",
+      "A": [
+        [
+          {
+            "n": "720",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "720",
+      "plot": [
+        {
+          "n": "720",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-22",
+    "case": 0,
+    "last": {
+      "title": "Justificar el uso de la inversa",
+      "text": "Primero comprobamos que el determinante del factor que se invierte es no nulo. De AA⁻¹=I se obtiene det(A)det(A⁻¹)=1; al dividir, det(A⁻¹)=1/det(A). Los paréntesis indican a qué matriz se aplica la inversión.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-23",
+    "case": 0,
+    "last": {
+      "title": "Multiplicar",
+      "text": "(1/2)(−3)=−3/2.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-24",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-24",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 27
+  },
+  {
+    "key": "3.1-24",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 27
+  },
+  {
+    "key": "3.1-25",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-25",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 27
+  },
+  {
+    "key": "3.1-25",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 27
+  },
+  {
+    "key": "3.1-T1",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-T2",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T3",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-T4",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T5",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T6",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T7",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T8",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T9",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.1-T10",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T11",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T12",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-T13",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T14",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T15",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T16",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.1-T17",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T18",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-T19",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.1-ML1",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -18.",
+      "A": [
+        [
+          {
+            "n": "-18",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-18",
+      "plot": [
+        {
+          "n": "-18",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.1-ML1",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 5.",
+      "A": [
+        [
+          {
+            "n": "5",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "5",
+      "plot": [
+        {
+          "n": "5",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 32
+  },
+  {
+    "key": "3.1-ML2",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -9.",
+      "A": [
+        [
+          {
+            "n": "-9",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-9",
+      "plot": [
+        {
+          "n": "-9",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 13
+  },
+  {
+    "key": "3.1-ML2",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 5.",
+      "A": [
+        [
+          {
+            "n": "5",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "5",
+      "plot": [
+        {
+          "n": "5",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 21
+  },
+  {
+    "key": "3.1-ML3",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 4.",
+      "A": [
+        [
+          {
+            "n": "4",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "4",
+      "plot": [
+        {
+          "n": "4",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 13
+  },
+  {
+    "key": "3.1-ML3",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 33
+  },
+  {
+    "key": "3.1-ML4",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 11
+  },
+  {
+    "key": "3.1-ML4",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 9.",
+      "A": [
+        [
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "9",
+      "plot": [
+        {
+          "n": "9",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.1-ML4",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 1.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "1",
+      "plot": [
+        {
+          "n": "1",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 5
+  },
+  {
+    "key": "3.1-ML5",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "12",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.2-1",
+    "case": 0,
+    "last": {
+      "title": "Matriz completa de cofactores",
+      "text": "Para obtener la adjunta hay que transponer esta matriz.",
+      "A": [
+        [
+          {
+            "n": "-11",
+            "d": "1"
+          },
+          {
+            "n": "29",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-4",
+            "d": "1"
+          },
+          {
+            "n": "7",
+            "d": "1"
+          },
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "2",
+            "d": "1"
+          },
+          {
+            "n": "-10",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "cofactors": [
+        [
+          {
+            "n": "-11",
+            "d": "1"
+          },
+          {
+            "n": "29",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-4",
+            "d": "1"
+          },
+          {
+            "n": "7",
+            "d": "1"
+          },
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "2",
+            "d": "1"
+          },
+          {
+            "n": "-10",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-11",
+          "d": "1"
+        },
+        {
+          "n": "-4",
+          "d": "1"
+        },
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Primera columna de cofactores"
+    },
+    "steps": 96,
+    "cofactors": [
+      [
+        "-11",
+        "29",
+        "1"
+      ],
+      [
+        "-4",
+        "7",
+        "-2"
+      ],
+      [
+        "2",
+        "-10",
+        "1"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-2",
+    "case": 0,
+    "last": {
+      "title": "Cofactores solicitados",
+      "text": "C13=-9; C21=0; C22=0; C23=0; C24=13; C33=3; C43=-2.",
+      "A": null,
+      "selectedCofactors": [
+        [
+          0,
+          2,
+          "-9"
+        ],
+        [
+          1,
+          0,
+          "0"
+        ],
+        [
+          1,
+          1,
+          "0"
+        ],
+        [
+          1,
+          2,
+          "0"
+        ],
+        [
+          1,
+          3,
+          "13"
+        ],
+        [
+          2,
+          2,
+          "3"
+        ],
+        [
+          3,
+          2,
+          "-2"
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-9",
+          "d": "1"
+        },
+        {
+          "n": "0",
+          "d": "1"
+        },
+        {
+          "n": "0",
+          "d": "1"
+        },
+        {
+          "n": "0",
+          "d": "1"
+        },
+        {
+          "n": "13",
+          "d": "1"
+        },
+        {
+          "n": "3",
+          "d": "1"
+        },
+        {
+          "n": "-2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Cofactores en el orden indicado"
+    },
+    "steps": 149,
+    "selectedCofactors": [
+      [
+        0,
+        2,
+        "-9"
+      ],
+      [
+        1,
+        0,
+        "0"
+      ],
+      [
+        1,
+        1,
+        "0"
+      ],
+      [
+        1,
+        2,
+        "0"
+      ],
+      [
+        1,
+        3,
+        "13"
+      ],
+      [
+        2,
+        2,
+        "3"
+      ],
+      [
+        3,
+        2,
+        "-2"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-3",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -43.",
+      "A": [
+        [
+          {
+            "n": "-43",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-43",
+      "plot": [
+        {
+          "n": "-43",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 30
+  },
+  {
+    "key": "3.2-3",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 75.",
+      "A": [
+        [
+          {
+            "n": "75",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "75",
+      "plot": [
+        {
+          "n": "75",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 98
+  },
+  {
+    "key": "3.2-3",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 22
+  },
+  {
+    "key": "3.2-4",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 9.",
+      "A": [
+        [
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "9",
+      "plot": [
+        {
+          "n": "9",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 102
+  },
+  {
+    "key": "3.2-4",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 13.",
+      "A": [
+        [
+          {
+            "n": "13",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "13",
+      "plot": [
+        {
+          "n": "13",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 23
+  },
+  {
+    "key": "3.2-4",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 14.",
+      "A": [
+        [
+          {
+            "n": "14",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "14",
+      "plot": [
+        {
+          "n": "14",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 28
+  },
+  {
+    "key": "3.2-5",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 102
+  },
+  {
+    "key": "3.2-5",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -6.",
+      "A": [
+        [
+          {
+            "n": "-6",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-6",
+      "plot": [
+        {
+          "n": "-6",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 23
+  },
+  {
+    "key": "3.2-5",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -36.",
+      "A": [
+        [
+          {
+            "n": "-36",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-36",
+      "plot": [
+        {
+          "n": "-36",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 22
+  },
+  {
+    "key": "3.2-6",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -135.",
+      "A": [
+        [
+          {
+            "n": "-135",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-135",
+      "plot": [
+        {
+          "n": "-135",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 53
+  },
+  {
+    "key": "3.2-6",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -20.",
+      "A": [
+        [
+          {
+            "n": "-20",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-20",
+      "plot": [
+        {
+          "n": "-20",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 23
+  },
+  {
+    "key": "3.2-6",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -20.",
+      "A": [
+        [
+          {
+            "n": "-20",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-20",
+      "plot": [
+        {
+          "n": "-20",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 30
+  },
+  {
+    "key": "3.2-7",
+    "case": 0,
+    "last": {
+      "title": "Por qué resulta cero",
+      "text": "Es el desarrollo por la fila 3 de una matriz que repite en esa fila la fila 1. Dos filas iguales fuerzan determinante cero.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.2-8",
+    "case": 0,
+    "last": {
+      "title": "adj(A)·A",
+      "text": "También debe ser det(A)I.",
+      "A": [
+        [
+          {
+            "n": "-7",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "-7",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "-7",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Ambos productos coinciden con det(A)I."
+    },
+    "steps": 102,
+    "cofactors": [
+      [
+        "2",
+        "1",
+        "-4"
+      ],
+      [
+        "-7",
+        "-7",
+        "7"
+      ],
+      [
+        "-6",
+        "-3",
+        "5"
+      ]
+    ],
+    "adjugate": [
+      [
+        "2",
+        "-7",
+        "-6"
+      ],
+      [
+        "1",
+        "-7",
+        "-3"
+      ],
+      [
+        "-4",
+        "7",
+        "5"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-9",
+    "case": 0,
+    "last": {
+      "title": "adj(A)·A",
+      "text": "También debe ser det(A)I.",
+      "A": [
+        [
+          {
+            "n": "150",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "150",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "150",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Ambos productos coinciden con det(A)I."
+    },
+    "steps": 104,
+    "cofactors": [
+      [
+        "24",
+        "19",
+        "-4"
+      ],
+      [
+        "-42",
+        "-2",
+        "32"
+      ],
+      [
+        "-30",
+        "-30",
+        "30"
+      ]
+    ],
+    "adjugate": [
+      [
+        "24",
+        "-42",
+        "-30"
+      ],
+      [
+        "19",
+        "-2",
+        "-30"
+      ],
+      [
+        "-4",
+        "32",
+        "30"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-10",
+    "case": 0,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 25,
+    "cofactors": [
+      [
+        "4",
+        "3"
+      ],
+      [
+        "-2",
+        "3"
+      ]
+    ],
+    "adjugate": [
+      [
+        "4",
+        "-2"
+      ],
+      [
+        "3",
+        "3"
+      ]
+    ],
+    "inverse": [
+      [
+        "2/9",
+        "-1/9"
+      ],
+      [
+        "1/6",
+        "1/6"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-10",
+    "case": 1,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 102,
+    "cofactors": [
+      [
+        "3",
+        "2",
+        "-1"
+      ],
+      [
+        "-6",
+        "10",
+        "2"
+      ],
+      [
+        "2",
+        "-8",
+        "4"
+      ]
+    ],
+    "adjugate": [
+      [
+        "3",
+        "-6",
+        "2"
+      ],
+      [
+        "2",
+        "10",
+        "-8"
+      ],
+      [
+        "-1",
+        "2",
+        "4"
+      ]
+    ],
+    "inverse": [
+      [
+        "3/14",
+        "-3/7",
+        "1/7"
+      ],
+      [
+        "1/7",
+        "5/7",
+        "-4/7"
+      ],
+      [
+        "-1/14",
+        "1/7",
+        "2/7"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-10",
+    "case": 2,
+    "last": {
+      "title": "No existe inversa",
+      "text": "No se puede dividir la adjunta por cero.",
+      "A": null,
+      "check": "A es singular."
+    },
+    "steps": 99,
+    "cofactors": [
+      [
+        "-2",
+        "2",
+        "-4"
+      ],
+      [
+        "-1",
+        "1",
+        "-2"
+      ],
+      [
+        "7",
+        "-7",
+        "14"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-2",
+        "-1",
+        "7"
+      ],
+      [
+        "2",
+        "1",
+        "-7"
+      ],
+      [
+        "-4",
+        "-2",
+        "14"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-11",
+    "case": 0,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 104,
+    "cofactors": [
+      [
+        "-33",
+        "-26",
+        "1"
+      ],
+      [
+        "11",
+        "-10",
+        "-3"
+      ],
+      [
+        "11",
+        "14",
+        "13"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-33",
+        "11",
+        "11"
+      ],
+      [
+        "-26",
+        "-10",
+        "14"
+      ],
+      [
+        "1",
+        "-3",
+        "13"
+      ]
+    ],
+    "inverse": [
+      [
+        "3/8",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "13/44",
+        "5/44",
+        "-7/44"
+      ],
+      [
+        "-1/88",
+        "3/88",
+        "-13/88"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-11",
+    "case": 1,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 25,
+    "cofactors": [
+      [
+        "2",
+        "1"
+      ],
+      [
+        "-3",
+        "2"
+      ]
+    ],
+    "adjugate": [
+      [
+        "2",
+        "-3"
+      ],
+      [
+        "1",
+        "2"
+      ]
+    ],
+    "inverse": [
+      [
+        "2/7",
+        "-3/7"
+      ],
+      [
+        "1/7",
+        "2/7"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-11",
+    "case": 2,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 98,
+    "cofactors": [
+      [
+        "-10",
+        "0",
+        "0"
+      ],
+      [
+        "2",
+        "-8",
+        "-4"
+      ],
+      [
+        "-6",
+        "-16",
+        "12"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-10",
+        "2",
+        "-6"
+      ],
+      [
+        "0",
+        "-8",
+        "-16"
+      ],
+      [
+        "0",
+        "-4",
+        "12"
+      ]
+    ],
+    "inverse": [
+      [
+        "1/4",
+        "-1/20",
+        "3/20"
+      ],
+      [
+        "0",
+        "1/5",
+        "2/5"
+      ],
+      [
+        "0",
+        "1/10",
+        "-3/10"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-12",
+    "case": 0,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 100,
+    "cofactors": [
+      [
+        "2",
+        "-4",
+        "-2"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "-2",
+        "5",
+        "4"
+      ]
+    ],
+    "adjugate": [
+      [
+        "2",
+        "0",
+        "-2"
+      ],
+      [
+        "-4",
+        "1",
+        "5"
+      ],
+      [
+        "-2",
+        "0",
+        "4"
+      ]
+    ],
+    "inverse": [
+      [
+        "1",
+        "0",
+        "-1"
+      ],
+      [
+        "-2",
+        "1/2",
+        "5/2"
+      ],
+      [
+        "-1",
+        "0",
+        "2"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-12",
+    "case": 1,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 25,
+    "cofactors": [
+      [
+        "-1",
+        "-2"
+      ],
+      [
+        "1",
+        "5"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-1",
+        "1"
+      ],
+      [
+        "-2",
+        "5"
+      ]
+    ],
+    "inverse": [
+      [
+        "1/3",
+        "-1/3"
+      ],
+      [
+        "2/3",
+        "-5/3"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-12",
+    "case": 2,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 104,
+    "cofactors": [
+      [
+        "-4",
+        "16",
+        "14"
+      ],
+      [
+        "-8",
+        "-10",
+        "7"
+      ],
+      [
+        "32",
+        "-2",
+        "-7"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-4",
+        "-8",
+        "32"
+      ],
+      [
+        "16",
+        "-10",
+        "-2"
+      ],
+      [
+        "14",
+        "7",
+        "-7"
+      ]
+    ],
+    "inverse": [
+      [
+        "-1/21",
+        "-2/21",
+        "8/21"
+      ],
+      [
+        "4/21",
+        "-5/42",
+        "-1/42"
+      ],
+      [
+        "1/6",
+        "1/12",
+        "-1/12"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-13",
+    "case": 0,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 25,
+    "cofactors": [
+      [
+        "0",
+        "-2"
+      ],
+      [
+        "-1",
+        "-3"
+      ]
+    ],
+    "adjugate": [
+      [
+        "0",
+        "-1"
+      ],
+      [
+        "-2",
+        "-3"
+      ]
+    ],
+    "inverse": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1",
+        "3/2"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-13",
+    "case": 1,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 92,
+    "cofactors": [
+      [
+        "-6",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-12"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-6",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "8",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-12"
+      ]
+    ],
+    "inverse": [
+      [
+        "1/4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1/3",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/2"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-13",
+    "case": 2,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 454,
+    "cofactors": [
+      [
+        "-30",
+        "-32",
+        "-12",
+        "16"
+      ],
+      [
+        "-35",
+        "4",
+        "-14",
+        "-2"
+      ],
+      [
+        "27",
+        "4",
+        "-14",
+        "-2"
+      ],
+      [
+        "-2",
+        "-60",
+        "24",
+        "-32"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-30",
+        "-35",
+        "27",
+        "-2"
+      ],
+      [
+        "-32",
+        "4",
+        "4",
+        "-60"
+      ],
+      [
+        "-12",
+        "-14",
+        "-14",
+        "24"
+      ],
+      [
+        "16",
+        "-2",
+        "-2",
+        "-32"
+      ]
+    ],
+    "inverse": [
+      [
+        "15/62",
+        "35/124",
+        "-27/124",
+        "1/62"
+      ],
+      [
+        "8/31",
+        "-1/31",
+        "-1/31",
+        "15/31"
+      ],
+      [
+        "3/31",
+        "7/62",
+        "7/62",
+        "-6/31"
+      ],
+      [
+        "-4/31",
+        "1/62",
+        "1/62",
+        "8/31"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-14",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 9.",
+      "A": [
+        [
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "9",
+      "plot": [
+        {
+          "n": "9",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 13
+  },
+  {
+    "key": "3.2-14",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -2.",
+      "A": [
+        [
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-2",
+      "plot": [
+        {
+          "n": "-2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.2-14",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 18
+  },
+  {
+    "key": "3.2-14",
+    "case": 3,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 13.",
+      "A": [
+        [
+          {
+            "n": "13",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "13",
+      "plot": [
+        {
+          "n": "13",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 31
+  },
+  {
+    "key": "3.2-15",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 18
+  },
+  {
+    "key": "3.2-15",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 32
+  },
+  {
+    "key": "3.2-15",
+    "case": 2,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 18
+  },
+  {
+    "key": "3.2-15",
+    "case": 3,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -2.",
+      "A": [
+        [
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-2",
+      "plot": [
+        {
+          "n": "-2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 14
+  },
+  {
+    "key": "3.2-16",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.2-16",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.2-17",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "4",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 6
+  },
+  {
+    "key": "3.2-17",
+    "case": 1,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 16
+  },
+  {
+    "key": "3.2-T1",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.2-T2",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.2-T3",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.2-T4",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.2-T5",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.2-T6",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 19
+  },
+  {
+    "key": "3.2-T7",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.2-T8",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.2-T9",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.2-T10",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.2-T11",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.2-T12",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.2-ML1",
+    "case": 0,
+    "last": {
+      "title": "Matriz completa de cofactores",
+      "text": "Para obtener la adjunta hay que transponer esta matriz.",
+      "A": [
+        [
+          {
+            "n": "-11",
+            "d": "1"
+          },
+          {
+            "n": "29",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-4",
+            "d": "1"
+          },
+          {
+            "n": "7",
+            "d": "1"
+          },
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "2",
+            "d": "1"
+          },
+          {
+            "n": "-10",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "cofactors": [
+        [
+          {
+            "n": "-11",
+            "d": "1"
+          },
+          {
+            "n": "29",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-4",
+            "d": "1"
+          },
+          {
+            "n": "7",
+            "d": "1"
+          },
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "2",
+            "d": "1"
+          },
+          {
+            "n": "-10",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-11",
+          "d": "1"
+        },
+        {
+          "n": "-4",
+          "d": "1"
+        },
+        {
+          "n": "2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Primera columna de cofactores"
+    },
+    "steps": 96,
+    "cofactors": [
+      [
+        "-11",
+        "29",
+        "1"
+      ],
+      [
+        "-4",
+        "7",
+        "-2"
+      ],
+      [
+        "2",
+        "-10",
+        "1"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-ML2",
+    "case": 0,
+    "last": {
+      "title": "Cofactores solicitados",
+      "text": "C21=-5; C22=1; C23=13.",
+      "A": null,
+      "selectedCofactors": [
+        [
+          1,
+          0,
+          "-5"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "13"
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-5",
+          "d": "1"
+        },
+        {
+          "n": "1",
+          "d": "1"
+        },
+        {
+          "n": "13",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Cofactores en el orden indicado"
+    },
+    "steps": 32,
+    "selectedCofactors": [
+      [
+        1,
+        0,
+        "-5"
+      ],
+      [
+        1,
+        1,
+        "1"
+      ],
+      [
+        1,
+        2,
+        "13"
+      ]
+    ]
+  },
+  {
+    "key": "3.2-ML3",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 0.",
+      "A": [
+        [
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "0",
+      "plot": [
+        {
+          "n": "0",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 23
+  },
+  {
+    "key": "3.3-1",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -24.",
+      "A": [
+        [
+          {
+            "n": "-24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-24",
+      "plot": [
+        {
+          "n": "-24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 26
+  },
+  {
+    "key": "3.3-1",
+    "case": 1,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 24.",
+      "A": [
+        [
+          {
+            "n": "24",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "24",
+      "plot": [
+        {
+          "n": "24",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 122
+  },
+  {
+    "key": "3.3-2",
+    "case": 0,
+    "last": {
+      "title": "Resultado",
+      "text": "det(C)=3·2·5=30.",
+      "A": [
+        [
+          "a1 - b1",
+          "a2 - b2",
+          "a3 - b3"
+        ],
+        [
+          "3*b1",
+          "3*b2",
+          "3*b3"
+        ],
+        [
+          "2*c1",
+          "2*c2",
+          "2*c3"
+        ]
+      ]
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.3-3",
+    "case": 0,
+    "last": {
+      "title": "Justificar el uso de la inversa",
+      "text": "Primero comprobamos que el determinante del factor que se invierte es no nulo. De AA⁻¹=I se obtiene det(A)det(A⁻¹)=1; al dividir, det(A⁻¹)=1/det(A). Los paréntesis indican a qué matriz se aplica la inversión.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.3-4",
+    "case": 0,
+    "last": {
+      "title": "Justificar el uso de la inversa",
+      "text": "Primero comprobamos que el determinante del factor que se invierte es no nulo. De AA⁻¹=I se obtiene det(A)det(A⁻¹)=1; al dividir, det(A⁻¹)=1/det(A). Los paréntesis indican a qué matriz se aplica la inversión.",
+      "A": null
+    },
+    "steps": 6
+  },
+  {
+    "key": "3.3-5",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.3-6",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -2.",
+      "A": [
+        [
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-2",
+      "plot": [
+        {
+          "n": "-2",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 17
+  },
+  {
+    "key": "3.3-7",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = 172.",
+      "A": [
+        [
+          {
+            "n": "172",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "172",
+      "plot": [
+        {
+          "n": "172",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.3-8",
+    "case": 0,
+    "last": {
+      "title": "Matriz completa de cofactores",
+      "text": "Para obtener la adjunta hay que transponer esta matriz.",
+      "A": [
+        [
+          {
+            "n": "44",
+            "d": "1"
+          },
+          {
+            "n": "-21",
+            "d": "1"
+          },
+          {
+            "n": "8",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-6",
+            "d": "1"
+          },
+          {
+            "n": "21",
+            "d": "1"
+          },
+          {
+            "n": "11",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-17",
+            "d": "1"
+          },
+          {
+            "n": "-7",
+            "d": "1"
+          },
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "cofactors": [
+        [
+          {
+            "n": "44",
+            "d": "1"
+          },
+          {
+            "n": "-21",
+            "d": "1"
+          },
+          {
+            "n": "8",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-6",
+            "d": "1"
+          },
+          {
+            "n": "21",
+            "d": "1"
+          },
+          {
+            "n": "11",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-17",
+            "d": "1"
+          },
+          {
+            "n": "-7",
+            "d": "1"
+          },
+          {
+            "n": "9",
+            "d": "1"
+          }
+        ]
+      ],
+      "plot": [
+        {
+          "n": "44",
+          "d": "1"
+        },
+        {
+          "n": "-6",
+          "d": "1"
+        },
+        {
+          "n": "-17",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Primera columna de cofactores"
+    },
+    "steps": 100,
+    "cofactors": [
+      [
+        "44",
+        "-21",
+        "8"
+      ],
+      [
+        "-6",
+        "21",
+        "11"
+      ],
+      [
+        "-17",
+        "-7",
+        "9"
+      ]
+    ]
+  },
+  {
+    "key": "3.3-9",
+    "case": 0,
+    "last": {
+      "title": "Determinante calculado",
+      "text": "det(A) = -218.",
+      "A": [
+        [
+          {
+            "n": "-218",
+            "d": "1"
+          }
+        ]
+      ],
+      "result": "-218",
+      "plot": [
+        {
+          "n": "-218",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Determinante exacto",
+      "check": "Comprobación por definición: coincide."
+    },
+    "steps": 36
+  },
+  {
+    "key": "3.3-10",
+    "case": 0,
+    "last": {
+      "title": "adj(A)·A",
+      "text": "También debe ser det(A)I.",
+      "A": [
+        [
+          {
+            "n": "-34",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "-34",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "-34",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Ambos productos coinciden con det(A)I."
+    },
+    "steps": 102,
+    "cofactors": [
+      [
+        "-7",
+        "5",
+        "-4"
+      ],
+      [
+        "8",
+        "4",
+        "-10"
+      ],
+      [
+        "-13",
+        "-15",
+        "12"
+      ]
+    ],
+    "adjugate": [
+      [
+        "-7",
+        "8",
+        "-13"
+      ],
+      [
+        "5",
+        "4",
+        "-15"
+      ],
+      [
+        "-4",
+        "-10",
+        "12"
+      ]
+    ]
+  },
+  {
+    "key": "3.3-11",
+    "case": 0,
+    "last": {
+      "title": "Comprobar ambos productos",
+      "text": "A·A⁻¹ e A⁻¹·A deben ser la identidad.",
+      "A": [
+        [
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "0",
+            "d": "1"
+          },
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ]
+      ],
+      "check": "Comprobación exacta en ambos órdenes: identidad."
+    },
+    "steps": 102,
+    "cofactors": [
+      [
+        "0",
+        "-2",
+        "1"
+      ],
+      [
+        "5",
+        "7",
+        "-1"
+      ],
+      [
+        "-5",
+        "-4",
+        "2"
+      ]
+    ],
+    "adjugate": [
+      [
+        "0",
+        "5",
+        "-5"
+      ],
+      [
+        "-2",
+        "7",
+        "-4"
+      ],
+      [
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "inverse": [
+      [
+        "0",
+        "1",
+        "-1"
+      ],
+      [
+        "-2/5",
+        "7/5",
+        "-4/5"
+      ],
+      [
+        "1/5",
+        "-1/5",
+        "2/5"
+      ]
+    ]
+  },
+  {
+    "key": "3.3-12",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 12
+  },
+  {
+    "key": "3.3-13",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.3-14",
+    "case": 0,
+    "last": {
+      "title": "Solución del sistema",
+      "text": "x=-2; y=1; z=-3.",
+      "A": [
+        [
+          {
+            "n": "-2",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "-3",
+            "d": "1"
+          }
+        ]
+      ],
+      "solution": [
+        [
+          "-2"
+        ],
+        [
+          "1"
+        ],
+        [
+          "-3"
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-2",
+          "d": "1"
+        },
+        {
+          "n": "1",
+          "d": "1"
+        },
+        {
+          "n": "-3",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Solución en el orden x, y, z",
+      "check": "Comprobación exacta: A·x−b=0."
+    },
+    "steps": 71
+  },
+  {
+    "key": "3.3-15",
+    "case": 0,
+    "last": {
+      "title": "Conclusión",
+      "text": "Los determinantes de cada igualdad son iguales sin utilizar un desarrollo de cofactores.",
+      "A": null
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.3-16",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es no singular.",
+      "A": null,
+      "parameterDet": "4",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 6
+  },
+  {
+    "key": "3.3-17",
+    "case": 0,
+    "last": {
+      "title": "Interpretar este valor",
+      "text": "Para este parámetro la matriz es singular.",
+      "A": null,
+      "parameterDet": "0",
+      "check": "Este cálculo comprueba un valor. La solución algebraica general está en el desarrollo del ejercicio."
+    },
+    "steps": 10
+  },
+  {
+    "key": "3.3-18",
+    "case": 0,
+    "last": {
+      "title": "Solución del sistema",
+      "text": "x=-1; y=1; z=6.",
+      "A": [
+        [
+          {
+            "n": "-1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "1",
+            "d": "1"
+          }
+        ],
+        [
+          {
+            "n": "6",
+            "d": "1"
+          }
+        ]
+      ],
+      "solution": [
+        [
+          "-1"
+        ],
+        [
+          "1"
+        ],
+        [
+          "6"
+        ]
+      ],
+      "plot": [
+        {
+          "n": "-1",
+          "d": "1"
+        },
+        {
+          "n": "1",
+          "d": "1"
+        },
+        {
+          "n": "6",
+          "d": "1"
+        }
+      ],
+      "plotLabel": "Solución en el orden x, y, z",
+      "check": "Comprobación exacta: A·x−b=0."
+    },
+    "steps": 77
+  },
+  {
+    "key": "3.3-T1",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.3-T2",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.3-T3",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.3-T4",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 7
+  },
+  {
+    "key": "3.3-T5",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.3-T6",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  },
+  {
+    "key": "3.3-T7",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.3-T8",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 9
+  },
+  {
+    "key": "3.3-T9",
+    "case": 0,
+    "last": {
+      "title": "Cierre de la demostración",
+      "text": "Hemos obtenido la afirmación del enunciado a partir de sus hipótesis, mediante las igualdades y reglas justificadas arriba. La matriz fue arbitraria; por ello la conclusión es general. Los ejemplos numéricos que se ensayen en el laboratorio sólo ilustran este argumento.",
+      "A": null
+    },
+    "steps": 8
+  }
+]
